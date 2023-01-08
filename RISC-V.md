@@ -69,3 +69,21 @@
 
          6. 返回調用函數的位(使用ret指令)。
 
+      彙編器
+
+      彙編指示符（assemble directives）。
+         它們是彙編器的命令，具有告訴彙編器代碼和數據的位置、指定程序中使用的特定代碼和數據常量等作用。
+         ex:
+            .text:進入代碼段。
+
+            .align 2:後續代碼按22字節對齊。
+
+            .globl main:聲明全局符號“main”。
+
+            .section .rodata:進入只讀數據段。
+
+            .balign 4:數據段按4字節對齊。
+
+            .string “Hello, %s!\n”:創建空字符結尾的字符串。
+
+            .string “world”:創建空字符結尾的字符串。
