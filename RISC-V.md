@@ -209,3 +209,11 @@
    從高通的S865開始已經開始慢慢地轉向了RISC-V，在 PC、行動裝置、可穿戴裝置、聯網汽車和AR/VR裝置中有採用了RISC-V微控制器。高通已經出貨了超過6.5億個RISC-V內核，悄無聲息的成為「RISC-V 實行的領導者之一」
 
    代表這個RISC-V充滿的潛力，期望未來功能會變得更加的完善
+
+* _**參考資料**_
+
+   http://riscvbook.com/chinese/RISC-V-Reader-Chinese-v2p1.pdf
+   
+   https://qooah.com/2022/12/19/qualcomm-originally-laid-out-risc-v-in-s865/
+
+   https://www.cmoney.tw/notes/note-detail.aspx?nid=506998
